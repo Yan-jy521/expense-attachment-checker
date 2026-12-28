@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+backend/.deps/
+backend/vendor/
+backend/pip-*/
+backend/tmp*/
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Runtime data
+.env
+backend/data/uploads/
+uploads/
+backend/logs/
+backend/uvicorn.*.log
+backend/uvi*.log
+backups/
+logs/
+pytest-of-*
+
+# Local / editor
+.pytest_cache/
+.tmp/
+.superpowers/
+.memsearch/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
